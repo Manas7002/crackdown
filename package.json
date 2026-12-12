@@ -89,8 +89,6 @@
         "from": "extension",
         "to": "extension"
       }
-    ],
-    "electronVersion": "45.5.0",
-    "electronDist": "C:\\Users\\Sriram Siva Manas\\AppData\\Local\\electron\\Cache\\3b240e2bf8f7a3bdbf4436b08f324ce6cefbc1d217c9b8ec4db54ca8fa1ca8de\\electron-v45.5.0-win32-x64.zip"
+    ]
   }
 }
