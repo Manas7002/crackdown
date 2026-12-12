@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Crackdown for Claude",
+  "version": "0.9.0",
+  "description": "Tells the Crackdown desktop app when Claude on claude.ai is writing a reply.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:17923/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "Crackdown for Claude" },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
